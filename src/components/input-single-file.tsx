@@ -62,8 +62,6 @@ export default function InputSingleFile({
     [formValues, name]
   );
 
-  console.log(formValues, name, formFile);
-
   const { fileExtension, fileSize } = React.useMemo(
     () => ({
       fileExtension: formFile?.name?.split(".")?.pop()?.toLowerCase() || "",
